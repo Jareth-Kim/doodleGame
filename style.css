@@ -1,67 +1,26 @@
-/* 
-====================
-Image Subject Detection Application
-Jareth Kim
-11/23/2026
-Demo from PROG 102 Code
-====================
-*/
-
-
-/* HTML styles */
- body {
- font-family: consolas, monospace;
- background: #9b2a86;
- background: linear-gradient(90deg, rgba(155, 42, 134, 1) 0%, rgba(199, 94, 87, 1) 50%, rgba(237, 178, 83, 1) 100%);
- display: grid;
- place-items: center;
- text-align: center;
- }
-
-@keyframes rotating {
-	0% {transform: rotate(-10deg);}
-	50% {transform: rotate(10deg);}
-	100% {transform: rotate(-10deg);}
+body {
+  display: grid;
+  background: #b5b5b5;
+  background: radial-gradient(circle,rgba(181, 181, 181, 1) 50%, rgba(43, 43, 43, 1) 100%);
+  font-size: 32pt;
+  font-family: consolas, monospace;
+  -webkit-text-stroke: 3px white;
+  paint-order: stroke fill;
+  text-align: center;
+  place-items: center;
 }
 
-h1 {
-	-webkit-text-stroke: 5px white;
-	paint-order: stroke fill;
-	animation-name: rotating;
-  	animation-duration: 4s;
-	animation-iteration-count: infinite;
-	animation-timing-function: ease-in-out;
+canvas {
+  border: outset;
+  border-width: 5px;
+  border-color: #000;
 }
 
-.content {  
-  max-width: 90%;
-  margin: auto;
- }
-
-#droparea, #output {
-      display: grid;
-      place-items: center;
-      justify-content: center;
+button {
+  border: outset;
+  background: #b5b5b5;
+  background: radial-gradient(circle,rgba(181, 181, 181, 1) 50%, rgba(43, 43, 43, 1) 100%);
+  font-size: 16pt;
+  margin: 5px;
+  padding: 5px;
 }
-
- /* Image Application Dropzone */
-
-    #dropzone {
-      width: 320px;
-      height: 240px;
-      border: 3px solid #000;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #CCC;
-      color: #999;
-      font-size: large;
-      font-weight: bold;
-      margin-bottom: 10px;
-      cursor: pointer;
-    }
-
-    #dropzone.hover {
-      border-color: #2b8efc;
-      color: #2b8efc;
-    }
